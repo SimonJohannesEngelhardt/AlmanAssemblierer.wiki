@@ -27,3 +27,19 @@ definiere haupt(): ganzzahl {
   }
 ```
 `waehrend(i > 0)` definiert eine while-Schleife, die so lange läuft, bis i kleiner gleich 0 ist. `drucke("%g\n, i)` gibt den Wert von i zusammen mit einem Linebreak auf der Konsole aus.
+
+4. Beispiel:
+```
+definiere ifElse(i: ganzzahl): nichts {
+  wenn (n == 1) {
+    drucke("1");
+  } ansonsten wenn (n == 2) {
+    drucke("2");
+  } ansonsten wenn (n == 3) {
+    drucke("3");
+  } ansonsten {
+    drucke("Ich kenne keine anderen Zahlen");
+  }
+} 
+```
+Das `wenn`, `ansonsten wenn`, `ansonsten` ist ein if-else-if-else Konstrukt. 
