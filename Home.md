@@ -19,7 +19,7 @@ Der Eval Visitor ist als ein minimalistischer Interpreter gedacht. Anfangs wurde
 Der Pretty Printer durchläuft den kompletten AST und generiert daraus wieder die Quellsprache. Hier wird vor allem darauf geachtet, dass die Einrückungen und weitere Syntax in einem einheitlichen Format wieder ausgegeben wird.
 
 ## TypeCheck Visitor
-Der TypeCheck Visitor durchläuft den AST und stellt sicher, dass die Typinformationen an allen Stellen stimmen. Eine Funktion muss tatsächlich den Wert zurückgeben, den sie angibt, zurückzugeben. Außerdem müssen die Typen bei Variablendefinitionen stimmen und bei Operationen. 
+Der TypeCheck Visitor durchläuft den AST und stellt sicher, dass die Typinformationen an allen Stellen stimmen. Eine Funktion muss tatsächlich den Wert zurückgeben, den sie angibt, zurückzugeben. Außerdem müssen die Typen bei Variablendefinitionen stimmen und bei Operationen. [Mehr zum Typsystem](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Typsystem)
 
 ## GenAssembly Visitor
 Der GenAssembly Visitor durchläuft den AST und generiert die x86 Instruktionen. Diese werden zuerst in einen StringBuilder geschrieben und letztlich auch in eine `.s` Datei, um dann weiter kompiliert zu werden. Der Visitor generiert auch eine `.c` und `.h` Datei, damit die generierten Funktionen auch in C aufgerufen werden können. [Mehr zur Assembly Generierung](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Assembly-Generierung)
