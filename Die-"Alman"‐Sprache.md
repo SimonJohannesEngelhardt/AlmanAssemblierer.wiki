@@ -30,7 +30,7 @@ definiere haupt(): ganzzahl {
 
 4. Beispiel:
 ```
-definiere ifElse(i: ganzzahl): nichts {
+definiere ifElse(n: ganzzahl): nichts {
   wenn (n == 1) {
     drucke("1");
   } ansonsten wenn (n == 2) {
