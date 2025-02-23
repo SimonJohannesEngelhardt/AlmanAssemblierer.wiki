@@ -7,10 +7,10 @@ Es wurde sich an den C-Konventionen orientiert. Das heißt der Caller ist dafür
 Variablen, die außerhalb einer Funktion stehen, werden als globale Variablen behandelt. Sie stehen jeder Funktion zur Verfügung. Werden innerhalb einer Funktion Variablen deklariert, so werden diese als lokale Variablen behandelt und stehen innerhalb der Funktion zur Verfügung. Wird auf eine Variable zugegriffen, so wird zuerst in der lokalen Scope nach der Variable gesucht. Falls keine gefunden wird, betrachtet man die globalen Variablen. 
 
 ## Ganzzahl
-In der Ausführung des Compilers werden nur ganze Zahlen und keine Dezimalzahlen implementiert. Eine Ganzzahl ist eine `signed 64-Bit` Zahl. Bei allen mathematischen Operationen werden die Assemblydirektiven für `quad`'s genutzt (`addq`, `imulq`, etc.).
+In der Ausführung des Compilers werden nur ganze Zahlen und keine Dezimalzahlen implementiert. Eine Ganzzahl ist eine `signed 64-Bit` Zahl. Bei allen mathematischen Operationen werden die Assemblydirektiven für `quad`'s genutzt (`addq`, `imulq`, etc.). Speichert man eine Ganzzahl global, so muss diese in der Data-Sektion gespeichert werden. Für korrekten Zugriff müssen die Bytes mit Speichergrenzen alligned sein. Deshalb braucht es für jede globale Variable folgende Direktive: `.p2align	3, 0x0`. Diese sorgt für das korrekte Schreiben in den Hauptspeicher.
 
 ## Strings
-Strings können nicht verändert werden. Sie können statisch vor dem Kompilieren angegeben werden als lokale oder globale Variable oder Inline in einer Funktion (z. B.: `drucke("%g", 1);`).
+Strings können nicht verändert werden. Sie können statisch vor dem Kompilieren angegeben werden als lokale oder globale Variable oder Inline in einer Funktion (z. B.: `drucke("%g", 1);`). Alle genutzten Strings werden gesammelt und zusammengefasst geschrieben in die Read-Only Sektion. Es wird nur ASCII unterstützt.
 
 ## Bibliotheksfunktionen
 Bisher wird nur eine C Bibliotheksfunktion unterstützt: `printf`. In der Quellsprache heißt diese Funktion `drucke` und nimmt als erstes Argument eine Zeichenkette an und danach beliebige Argumente. In der Zeichenkette können die nachfolgenden Argumente substituiert werden. Beispiel: `drucke("%g%z\n", 42, "Hallo Welt");`. Hierbei steht `g` für Ganzzahl und `z` für Zeichenkette. 
