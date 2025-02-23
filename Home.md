@@ -1,6 +1,7 @@
 # Projektdokumentation
 ## Einführung
 Das Projekt "AlmanAssemblierer" ist die Abgabe für den Kurs "Compilerbau". Ziel der Abgabe ist, einen Compiler zu schreiben, der von einer Quellsprache mithilfe einer Implementierungssprache in eine Zielsprache übersetzt. In meinem Projekt handelt es sich bei der Quellsprache um eine eigens entwickelte Sprache, die "Alman"-Sprache. Die Quellsprache ist **x86 Assembly** und die Implementierungssprache ist `Java`. Der Assembly Code kann nach der Generierung mit Tools wie `gcc` in Machine Code assembliert werden und dann direkt auf dem System ausgeführt werden. Um aber bis zu Machine Code zu kommen, sind einige Schritte nötig. Und da aller Anfang schwer ist, fängt man auch erst simpel an und arbeitet sich dann langsam hoch. Der erste Schritt ist der Lexer.
+[Mehr zu "Almn"-Sprache](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Die-%22Alman%22%E2%80%90Sprache)
 
 ### Lexer (Tokenizer)
 Ein*e Programmierer*in hat Code in der "Alman"-Sprache geschrieben. Diese Datei soll jetzt in die Zielsprache übersetzt werden. Dafür wird die Datei als Character Stream eingelesen und an einen Lexer bzw. Tokenizer übergeben, der mithilfe von regulären Ausdrücken zusammengehörende Zeichen zu Tokens zusammen gruppiert. Diese Tokens werden in einem Token Stream übergeben an den Parser
@@ -21,8 +22,9 @@ Der Pretty Printer durchläuft den kompletten AST und generiert daraus wieder di
 Der TypeCheck Visitor durchläuft den AST und stellt sicher, dass die Typinformationen an allen Stellen stimmen. Eine Funktion muss tatsächlich den Wert zurückgeben, den sie angibt, zurückzugeben. Außerdem müssen die Typen bei Variablendefinitionen stimmen und bei Operationen. 
 
 ### GenAssembly Visitor
-Der GenAssembly Visitor durchläuft den AST und generiert die x86 Instruktionen. Diese werden zuerst in einen StringBuilder geschrieben und letztlich auch in eine `.s` Datei, um dann weiter kompiliert zu werden. Der Visitor generiert auch eine `.c` und `.h` Datei, damit die generierten Funktionen auch in C aufgerufen werden können. 
+Der GenAssembly Visitor durchläuft den AST und generiert die x86 Instruktionen. Diese werden zuerst in einen StringBuilder geschrieben und letztlich auch in eine `.s` Datei, um dann weiter kompiliert zu werden. Der Visitor generiert auch eine `.c` und `.h` Datei, damit die generierten Funktionen auch in C aufgerufen werden können. [Mehr zur Assembly Generierung](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Assembly-Generierung)
 
 ### TailCall Visitor
 Der TailCall Visitor durchläuft Funktionsdefinitionen und prüft, ob diese nach dem Tail Call Muster vereinfacht werden können. Falls es möglich ist, wird ein Attribut an dem Knoten der Funktionsdefinition gesetzt und beim GenAssembly Visitor wird dann statt eines rekursiven Aufrufs eine `while`-Schleife in Assembly generiert.
+
 
