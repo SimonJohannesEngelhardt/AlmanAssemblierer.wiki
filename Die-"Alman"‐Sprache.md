@@ -1,5 +1,29 @@
 ## Aufbau der Sprache
+1. Beispiel:
+```
+definiere f(i: ganzzahl, j: ganzzahl) : ganzzahl{
+    gib zurueck i + j;
+}
+```
+Hier steht `definiere` für den Anfang einer Funktion. `f` ist der Name der Funktion. `(i: ganzzahl, j: ganzzahl)` steht für die Liste an Argumenten, die die Funktion bekommen soll. `: ganzzahl` definiert den Rückgabwert. `gib zurueck` gibt einen Wert aus der Funktion zurück. `i + j` sind zum einen Variablenzugriffe auf die Variablen i und j. Die beiden Werte werden durch das `+` addiert.
 
-## Typsystem
+2. Beispiel:
+```
+konstante h: ganzzahl = 100;
+definiere haupt(): ganzzahl {
+  lasse temp = h + h;
+  gib zurueck 0;
+}
+```
+`konstante h = 100` definiert eine globale unveränderbare Variable h mit dem Wert 100 vom Typ dezimalzahl. Die `haupt`-Funktion ist der Haupteinstiegspunkt. Wenn die kompilierte Datei ausgeführt wird, fängt das Programm hier mit der Ausführung an. Die Hauptfunktion muss eine Ganzzahl zurückgeben (0, wenn alles gut gelaufen ist, sonst eine andere Zahl). `lasse temp = h + h;` definiert eine lokale veränderbare Variable `temp` mit dem Wert `h+h`, was zu 200 evaluieren würde. 
 
-## main
+3. Beispiel:
+```
+definiere haupt(): ganzzahl {
+  lasse i: ganzzahl = 20;
+  waehrend(i > 0) {
+    drucke("%g\n", i);
+    i = i - 2;
+  }
+```
+`waehrend(i > 0)` definiert eine while-Schleife, die so lange läuft, bis i kleiner gleich 0 ist. `drucke("%g\n, i)` gibt den Wert von i zusammen mit einem Linebreak auf der Konsole aus.
