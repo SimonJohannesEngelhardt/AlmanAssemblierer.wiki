@@ -22,11 +22,17 @@ definiere haupt(): ganzzahl {
 definiere haupt(): ganzzahl {
   lasse i: ganzzahl = 20;
   waehrend(i > 0) {
+    wenn (i % 2 == 0) {
+      breche;
+    } ansonsten wenn (i % 3 == 0) {
+      fahre fort;
+    }
     drucke("%g\n", i);
-    i = i - 2;
+    i = i - 1;
   }
+}
 ```
-`waehrend(i > 0)` definiert eine while-Schleife, die so lange läuft, bis i kleiner gleich 0 ist. `drucke("%g\n, i)` gibt den Wert von i zusammen mit einem Linebreak auf der Konsole aus.
+`waehrend(i > 0)` definiert eine While-Schleife, die so lange läuft, bis i kleiner gleich 0 ist. `drucke("%g\n, i)` gibt den Wert von i zusammen mit einem Linebreak auf der Konsole aus.
 
 4. Beispiel:
 ```
