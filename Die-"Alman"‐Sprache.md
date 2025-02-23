@@ -42,4 +42,26 @@ definiere ifElse(n: ganzzahl): nichts {
   }
 } 
 ```
-Das `wenn`, `ansonsten wenn`, `ansonsten` ist ein if-else-if-else Konstrukt. 
+Das `wenn`, `ansonsten wenn`, `ansonsten` ist ein if-else-if-else Konstrukt.
+
+5. Beispiel:
+```
+definiere haupt(): ganzzahl {
+  ifElse(3);
+}
+``` 
+Hier wird die in 4. definierte Funktion aufgerufen, mit dem 1. Parameter gesetzt wird auf `3`. Eine Funktion kann beliebig viele Argumente definieren, die dann in genau der definierten Anzahl und entsprechendem Typ bei einem Funktionsaufruf übergeben werden müssen.
+```
+definiere haupt(): ganzzahl {
+  ifElse("Test"); // Falscher Type
+}
+```
+Das würde nicht gehen. Hier sieht man auch noch, wie ein Inline-Kommentar geschrieben wird. Für Mulitline-Kommentare schreibt man:
+```
+/*
+Text
+der
+nicht
+kompiliert
+wird.
+*/
