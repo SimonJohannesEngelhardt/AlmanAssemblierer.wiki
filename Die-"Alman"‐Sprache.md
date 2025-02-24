@@ -141,3 +141,5 @@ Es sind viele bekannte Operanden verfügbar:
 * `oder` Oder
 
 Es gibt keinen `not` Operator.
+Die Operator Precedence ist wie [hier](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html)
+beschrieben.
