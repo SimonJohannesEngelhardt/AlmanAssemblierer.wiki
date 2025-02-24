@@ -1,13 +1,20 @@
 ## Aufbau der Sprache
-1. Beispiel:
+
+### 1. Beispiel:
+
 ```
 definiere f(i: ganzzahl, j: ganzzahl) : ganzzahl{
     gib zurueck i + j;
 }
 ```
-Hier steht `definiere` für den Anfang einer Funktion. `f` ist der Name der Funktion. `(i: ganzzahl, j: ganzzahl)` steht für die Liste an Argumenten, die die Funktion bekommen soll. `: ganzzahl` definiert den Rückgabwert. `gib zurueck` gibt einen Wert aus der Funktion zurück. `i + j` sind zum einen Variablenzugriffe auf die Variablen i und j. Die beiden Werte werden durch das `+` addiert.
 
-2. Beispiel:
+Hier steht `definiere` für den Anfang einer Funktion. `f` ist der Name der Funktion. `(i: ganzzahl, j: ganzzahl)` steht
+für die Liste an Argumenten, die die Funktion bekommen soll. `: ganzzahl` definiert den Rückgabwert. `gib zurueck` gibt
+einen Wert aus der Funktion zurück. `i + j` sind zum einen Variablenzugriffe auf die Variablen i und j. Die beiden Werte
+werden durch das `+` addiert.
+
+### 2. Beispiel:
+
 ```
 konstante h: ganzzahl = 100;
 definiere haupt(): ganzzahl {
@@ -15,9 +22,15 @@ definiere haupt(): ganzzahl {
   gib zurueck 0;
 }
 ```
-`konstante h = 100` definiert eine globale unveränderbare Variable h mit dem Wert 100 vom Typ dezimalzahl. Die `haupt`-Funktion ist der Haupteinstiegspunkt. Wenn die kompilierte Datei ausgeführt wird, fängt das Programm hier mit der Ausführung an. Die Hauptfunktion muss eine Ganzzahl zurückgeben (0, wenn alles gut gelaufen ist, sonst eine andere Zahl). `lasse temp = h + h;` definiert eine lokale veränderbare Variable `temp` mit dem Wert `h+h`, was zu 200 evaluieren würde. 
 
-3. Beispiel:
+`konstante h = 100` definiert eine globale unveränderbare Variable h mit dem Wert 100 vom Typ dezimalzahl. Die `haupt`
+-Funktion ist der **Haupteinstiegspunkt**. Wenn die kompilierte Datei ausgeführt wird, fängt das Programm hier mit der
+Ausführung an. Die Hauptfunktion muss eine Ganzzahl zurückgeben (0, wenn alles gut gelaufen ist, sonst eine andere
+Zahl). `lasse temp = h + h;` definiert eine lokale veränderbare Variable `temp` mit dem Wert `h+h`, was zu 200
+evaluieren würde.
+
+### 3. Beispiel:
+
 ```
 definiere haupt(): ganzzahl {
   lasse i: ganzzahl = 20;
@@ -32,9 +45,12 @@ definiere haupt(): ganzzahl {
   }
 }
 ```
-`waehrend(i > 0)` definiert eine While-Schleife, die so lange läuft, bis i kleiner gleich 0 ist. `drucke("%g\n, i)` gibt den Wert von i zusammen mit einem Linebreak auf der Konsole aus.
 
-4. Beispiel:
+`waehrend(i > 0)` definiert eine While-Schleife, die so lange läuft, bis i kleiner gleich 0 ist. `drucke("%g\n, i)` gibt
+den Wert von i zusammen mit einem Linebreak auf der Konsole aus.
+
+### 4. Beispiel:
+
 ```
 definiere ifElse(n: ganzzahl): nichts {
   wenn (n == 1) {
@@ -48,21 +64,30 @@ definiere ifElse(n: ganzzahl): nichts {
   }
 } 
 ```
+
 Das `wenn`, `ansonsten wenn`, `ansonsten` ist ein if-else-if-else Konstrukt.
 
-5. Beispiel:
+### 5. Beispiel:
+
 ```
 definiere haupt(): ganzzahl {
   ifElse(3);
 }
 ``` 
-Hier wird die in 4. definierte Funktion aufgerufen, mit dem 1. Parameter gesetzt wird auf `3`. Eine Funktion kann beliebig viele Argumente definieren, die dann in genau der definierten Anzahl und entsprechendem Typ bei einem Funktionsaufruf übergeben werden müssen.
+
+Hier wird die in 4. definierte Funktion aufgerufen, mit dem 1. Parameter gesetzt wird auf `3`. Eine Funktion kann
+beliebig viele Argumente definieren, die dann in genau der definierten Anzahl und entsprechendem Typ bei einem
+Funktionsaufruf übergeben werden müssen.
+
 ```
 definiere haupt(): ganzzahl {
   ifElse("Test"); // Falscher Type
 }
 ```
-Das würde nicht gehen. Hier sieht man auch noch, wie ein Inline-Kommentar geschrieben wird. Für Mulitline-Kommentare schreibt man:
+
+Das würde nicht gehen. Hier sieht man auch noch, wie ein Inline-Kommentar geschrieben wird. Für Mulitline-Kommentare
+schreibt man:
+
 ```
 /*
 Text
