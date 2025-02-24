@@ -50,7 +50,8 @@ definiere haupt(): ganzzahl {
 ```
 
 `waehrend(i > 0)` definiert eine While-Schleife, die so lange läuft, bis i kleiner gleich 0 ist. `drucke("%g\n, i)` gibt
-den Wert von i zusammen mit einem Linebreak auf der Konsole aus. `breche` bricht die Schleife ab, `fahre fort` überspringt den derzeitigen Schleifendurchlauf und fängt den nächsten an.
+den Wert von i zusammen mit einem Linebreak auf der Konsole aus. `breche` bricht die Schleife ab, `fahre fort`
+überspringt den derzeitigen Schleifendurchlauf und fängt den nächsten an.
 
 ### 4. Beispiel:
 
@@ -102,6 +103,7 @@ wird.
 ```
 
 ### 7. Beispiel
+
 ```
 definiere rightAngledTriangle(n: ganzzahl): nichts {
     lasse i: ganzzahl = 0;
@@ -117,4 +119,25 @@ definiere rightAngledTriangle(n: ganzzahl): nichts {
     }
 }
 ```
+
 Verschachtelte Schleifen sind auch möglich.
+
+## Operanden
+
+Es sind viele bekannte Operanden verfügbar:
+
+* `+` Addition
+* `-` Subtraktion
+* `*` Multiplikation
+* `/` Division
+* `%` Modulo
+* `==` Gleichheit
+* `!=` Ungleichheit
+* `>` Größer als
+* `<` Kleiner als
+* `>=` Größer gleich
+* `<=` Kleiner gleich
+* `und` Und
+* `oder` Oder
+
+Es gibt keinen `not` Operator.
