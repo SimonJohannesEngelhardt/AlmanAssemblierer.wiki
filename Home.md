@@ -9,7 +9,7 @@ ist **x86 Assembly** und die Implementierungssprache ist `Java`. Der Assembly Co
 wie `gcc` in Machine Code assembliert werden und dann direkt auf dem System ausgeführt werden. Um aber bis zu Machine
 Code zu kommen, sind einige Schritte nötig. Und da aller Anfang schwer ist, fängt man auch erst simpel an und arbeitet
 sich dann langsam hoch. Der erste Schritt ist der Lexer.
-[Mehr zu "Almn"-Sprache](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Die-%22Alman%22%E2%80%90Sprache)
+[Mehr zur "Almn"-Sprache](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Die-%22Alman%22%E2%80%90Sprache)
 
 ## Lexer (Tokenizer)
 
