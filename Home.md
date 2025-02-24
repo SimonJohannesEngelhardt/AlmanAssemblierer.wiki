@@ -1,15 +1,23 @@
-# Projektdokumentation
+# Projektdokumentation "AlmanAssemblierer"
+
+> _Alman_ ist eine in vielen Sprachen gebräuchliche neutrale Bezeichnung für Deutsche. Im deutschen Sprachraum wird es
+> mitunter als Slangbegriff verwendet, mit dem mehrheitlich Menschen mit Migrationshintergrund sich über klischeehaft
+> „deutsches Verhalten“ [...] lustig machen. - [Wikipedia](https://de.wikipedia.org/wiki/Alman_(Ethnophaulismus))
 
 ## Einführung
 
-Das Projekt "AlmanAssemblierer" ist die Abgabe für den Kurs "Compilerbau". Ziel der Abgabe ist, einen Compiler zu
-schreiben, der von einer Quellsprache mithilfe einer Implementierungssprache in eine Zielsprache übersetzt. In meinem
-Projekt handelt es sich bei der Quellsprache um eine eigens entwickelte Sprache, die "Alman"-Sprache. Die Quellsprache
-ist **x86 Assembly** und die Implementierungssprache ist `Java`. Der Assembly Code kann nach der Generierung mit Tools
+Das Projekt "AlmanAssemblierer" ist die Abgabe für den Kurs "Compilerbau" an der Hochschule Rhein Main. Ziel der Abgabe
+ist, einen Compiler zu schreiben, der von einer Quellsprache mithilfe einer Implementierungssprache in eine Zielsprache
+übersetzt. In meinem
+Projekt handelt es sich bei der Quellsprache um eine eigens entwickelte Sprache, die `"Alman"-Sprache`. Eine Sprache bei
+der alle sonst geläufigen Programmierwörter in die deutsche Sprache übersetzt
+wurden. [Mehr zur "Almn"-Sprache](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Die-%22Alman%22%E2%80%90Sprache)
+
+Die Quellsprache ist `x86 Assembly` und die Implementierungssprache ist `Java`. Der Assembly Code kann nach der
+Generierung mit Tools
 wie `gcc` in Machine Code assembliert werden und dann direkt auf dem System ausgeführt werden. Um aber bis zu Machine
 Code zu kommen, sind einige Schritte nötig. Und da aller Anfang schwer ist, fängt man auch erst simpel an und arbeitet
 sich dann langsam hoch. Der erste Schritt ist der Lexer.
-[Mehr zur "Almn"-Sprache](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Die-%22Alman%22%E2%80%90Sprache)
 
 ## Lexer (Tokenizer)
 
@@ -17,7 +25,7 @@ Ein\*e Programmierer\*in hat Code in der "Alman"-Sprache geschrieben. Diese Date
 übersetzt
 werden. Dafür wird die Datei als Character Stream eingelesen und an einen Lexer bzw. Tokenizer übergeben, der mithilfe
 von regulären Ausdrücken zusammengehörende Zeichen zu Tokens zusammen gruppiert. Diese Tokens werden in einem Token
-Stream übergeben an den Parser
+Stream übergeben an den Parser.
 
 ## Parser
 
@@ -65,8 +73,6 @@ Der TailCall Visitor durchläuft Funktionsdefinitionen und prüft, ob diese nach
 können. Falls es möglich ist, wird ein Attribut an dem Knoten der Funktionsdefinition gesetzt und beim GenAssembly
 Visitor wird dann statt eines rekursiven Aufrufs eine `while`-Schleife in Assembly generiert.
 
-[Installations- und Ausführungsanweisungen](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/blob/main/README.MD)
-
 ## Weiterführende Wikieinträge:
 
 [Das Buildsystem](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Buildsystem)
@@ -74,5 +80,6 @@ Visitor wird dann statt eines rekursiven Aufrufs eine `while`-Schleife in Assemb
 
 ## Weitere Links:
 
+[Installations- und Ausführungsanweisungen](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/blob/main/README.MD)
 [Projekt Repository](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer)
 [ANTLR](https://www.antlr.org/)

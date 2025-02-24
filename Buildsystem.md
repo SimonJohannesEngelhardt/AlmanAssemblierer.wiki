@@ -1,7 +1,7 @@
 # Gradle
 
 Zum korrekten Bauen des Projekts wird Gradle genutzt. Die Konfiguration steht in `build.gradle.kts`. Es werden mehrere
-Plugins und Bibliotheken in Gradle genutzt:
+Plugins, Bibliotheken und Tasks in Gradle genutzt:
 
 ## application
 
@@ -12,18 +12,21 @@ werden.
 
 ## generateGrammarSource
 
-Generiert mit ANTLR die nötigen Java Dateien, um den Lexer und Parser zu nutzen. Vor dem eigentlichen Build wird dieser
+Eine eigens definierte Task die mit ANTLR die nötigen Java Dateien generiert, um den Lexer und Parser zu nutzen. Vor dem
+eigentlichen Build wird dieser
 Task ausgeführt.
 
 ## shadowJar
 
-Erstellt einen Fat-Jar, die alle Dependencies enthält. Diese Jar kann dann direkt ausgeführt werden und liegt in
+Eine Bibliothek die ein Fat-Jar erstellt, das alle Dependencies enthält. Diese Jar kann dann direkt ausgeführt werden
+und liegt in
 `build/libs/`.
 
 ## Tests
 
-Zum Testen werden noch die Bibliothek JUnit und Mockito dazugeladen.
+Zum Testen werden die Bibliothek [JUnit](https://junit.org/junit5/) und [Mockito](https://site.mockito.org/)
+dazugeladen.
 
 ## Argparse
 
-Parst die Argumente, die dem Programm übergeben werden und validiert diese. 
+Bibliothek, die die Argumente, die dem Programm übergeben werden parst und validiert. 

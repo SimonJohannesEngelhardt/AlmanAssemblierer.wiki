@@ -7,7 +7,7 @@ noch gebraucht werden, auf dem Stack zu speichern.
 
 ## Evaluierungskonvention
 
-Immer wenn eine Expression oder Funktion evaluiert wird, steht das Ergebniss am Ende in dem Register `%rax`.
+Immer wenn eine Expression oder Funktion evaluiert wird, steht das Ergebnis am Ende in dem Register `%rax`.
 
 ## Haupteinstiegspunkt
 

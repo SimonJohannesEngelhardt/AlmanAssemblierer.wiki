@@ -1,6 +1,8 @@
 # Testen
 
-Beim Testen wird JUnit und Mockito für einfaches ausführen von Tests sowie das Mocken einzelner Klassen und
+Beim Testen wird [JUnit](https://junit.org/junit5/) und [Mockito](https://site.mockito.org/) für einfaches ausführen von
+Tests sowie das Mocken
+einzelner Klassen und
 Rückgabeparametern.
 
 ## Testabdeckung
