@@ -77,6 +77,7 @@ Visitor wird dann statt eines rekursiven Aufrufs eine `while`-Schleife in Assemb
 
 [Das Buildsystem](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Buildsystem)
 [Testen](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Testen)
+[Limitationen](https://github.com/SimonJohannesEngelhardt/AlmanAssemblierer/wiki/Limitationen)
 
 ## Weitere Links:
 
